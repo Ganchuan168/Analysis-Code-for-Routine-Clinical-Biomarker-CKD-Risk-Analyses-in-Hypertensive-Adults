@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24562954.svg)](https://doi.org/10.5281/zenodo.24562954)
+
 # Analysis code: routine clinical biomarkers and chronic kidney disease in hypertensive adults
 
 This repository contains the R code for the analyses reported in:
